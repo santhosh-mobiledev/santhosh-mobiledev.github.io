@@ -4,11 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="Santhosh - iOS Developer with 2.5 years of iOS experience and 4 years in mobile application development. Skilled in Swift, UIKit, MVVM and REST API integration.">
-
+  <meta name="description" content="Santhosh S - iOS Application Developer with 2.5 years of iOS experience and approximately 4 years of mobile application development experience.">
   <meta name="theme-color" content="#080e1b">
-  <title>Santhosh | iOS Developer Portfolio</title>
+
+  <title>Santhosh S | iOS Application Developer</title>
 
   <style>
     :root {
@@ -57,23 +56,16 @@
     }
 
     nav {
-      min-height: 75px;
+      min-height: 70px;
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
-      gap: 20px;
-    }
-
-    .logo {
-      font-size: 24px;
-      font-weight: 800;
-      color: var(--blue);
     }
 
     .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 22px;
+      gap: 25px;
     }
 
     .nav-links a {
@@ -140,6 +132,8 @@
       font-weight: 700;
       font-size: 14px;
       transition: .2s;
+      cursor: pointer;
+      color: white;
     }
 
     .btn:hover {
@@ -315,7 +309,7 @@
     }
 
     .project li {
-      margin-bottom: 5px;
+      margin-bottom: 6px;
     }
 
     .project-gallery {
@@ -343,23 +337,6 @@
 
     .project-gallery a:hover img {
       transform: scale(1.04);
-    }
-
-    .challenge {
-      margin-top: 20px;
-      padding: 14px;
-      border-left: 3px solid var(--blue);
-      background: #0c1729;
-      border-radius: 5px;
-    }
-
-    .challenge strong {
-      color: var(--blue);
-      font-size: 13px;
-    }
-
-    .challenge p {
-      margin-top: 5px;
     }
 
     .tags {
@@ -416,16 +393,80 @@
       color: var(--muted);
     }
 
-    /* CONTACT */
+    /* EDUCATION */
 
-    .contact {
-      text-align: center;
+    .education h3 {
+      font-size: 18px;
     }
 
-    .contact p {
+    .education p {
       color: var(--muted);
-      max-width: 600px;
-      margin: 0 auto 25px;
+      margin-top: 5px;
+    }
+
+    /* CONTACT */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .contact-info p {
+      color: var(--muted);
+      margin: 14px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-info a {
+      color: var(--blue);
+    }
+
+    .contact-form {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 7px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 14px;
+      background: #0c1729;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+    }
+
+    .form-group textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      width: 100%;
+      font-family: inherit;
     }
 
     /* FOOTER */
@@ -443,7 +484,7 @@
     @media(max-width: 700px) {
       nav {
         padding: 15px 0;
-        flex-direction: column;
+        justify-content: center;
       }
 
       .nav-links {
@@ -460,7 +501,8 @@
       }
 
       .about-grid,
-      .project-grid {
+      .project-grid,
+      .contact-grid {
         grid-template-columns: 1fr;
       }
 
@@ -484,13 +526,12 @@
 <header>
   <div class="container">
     <nav>
-      <a class="logo" href="#home">Santhosh.</a>
-
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -504,7 +545,7 @@
   <section class="hero" id="home">
     <div class="container">
 
-      <div class="eyebrow">MOBILE APPLICATION DEVELOPER</div>
+      <div class="eyebrow">iOS APPLICATION DEVELOPER</div>
 
       <h1>
         Building meaningful<br>
@@ -512,35 +553,36 @@
       </h1>
 
       <p class="hero-text">
-        Hi, I'm Santhosh. An iOS Developer with 4 years of
-        mobile application development experience, including
-        2.5 years specializing in iOS development using Swift
-        and UIKit. I enjoy building reliable applications and
-        solving real-world technical challenges.
+        Hi, I'm Santhosh S. An iOS Application Developer with
+        2.5 years of professional iOS development experience
+        and approximately 4 years of overall mobile application
+        development experience. I specialize in Swift, UIKit,
+        MVVM architecture and REST API integration.
       </p>
 
       <div class="buttons">
         <a href="#projects" class="btn">Explore My Work ↗</a>
-        <a href="#contact" class="btn secondary">Get In Touch</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
       </div>
 
       <div class="stats">
+
         <div class="stat">
           <strong>4 Years</strong>
-          <span>Mobile Development</span>
+          <span>Overall Mobile Development</span>
         </div>
 
         <div class="stat">
           <strong>2.5 Years</strong>
-          <span>iOS Development</span>
+          <span>Professional iOS Development</span>
         </div>
 
         <div class="stat">
-          <strong>Swift</strong>
-          <span>Primary iOS Language</span>
+          <strong>3–4 Apps</strong>
+          <span>Apple App Store Contributions</span>
         </div>
-      </div>
 
+      </div>
     </div>
   </section>
 
@@ -555,44 +597,50 @@
       <div class="about-grid">
 
         <div class="panel">
+
           <p class="muted">
-            I am a Mobile Application Developer with experience
-            in developing and maintaining iOS and Android
-            applications. My current focus is iOS development
-            using Swift and UIKit.
+            I am an iOS Application Developer with 2.5 years
+            of professional iOS development experience and
+            approximately 4 years of overall mobile application
+            development experience.
           </p>
 
           <br>
 
           <p class="muted">
-            I have hands-on experience with MVVM architecture,
-            REST API integration, Firebase, Google Maps and
-            Razorpay. I have contributed to application
-            development from UI implementation through testing,
-            debugging and App Store deployment.
+            I work with Swift, UIKit, MVVM architecture,
+            REST API integration, JSON parsing and Auto Layout.
+            I have experience integrating Firebase, Google Maps
+            and Razorpay across multiple client applications.
           </p>
 
           <br>
 
           <p class="muted">
-            I enjoy learning new technologies, collaborating
-            with teams and finding practical solutions to
-            development challenges.
+            I have contributed to e-commerce, vehicle booking,
+            order management, payment processing and user
+            authentication workflows. I also have previous
+            Android development experience using Java and XML.
           </p>
+
         </div>
 
         <div class="panel">
+
           <h3>What I Work On</h3>
 
           <ul class="focus-list">
             <li>iOS application development</li>
             <li>Swift and UIKit</li>
             <li>MVVM architecture</li>
-            <li>REST API integration</li>
-            <li>Third-party SDK integration</li>
-            <li>Debugging and optimization</li>
-            <li>App Store deployment</li>
+            <li>REST API and JSON integration</li>
+            <li>Firebase integration</li>
+            <li>Google Maps integration</li>
+            <li>Payment gateway integration</li>
+            <li>App Store submissions</li>
+            <li>Debugging and maintenance</li>
           </ul>
+
         </div>
 
       </div>
@@ -609,17 +657,24 @@
 
       <div class="skills">
         <div class="skill">Swift</div>
+        <div class="skill">Java</div>
         <div class="skill">UIKit</div>
-        <div class="skill">SwiftUI · Beginner</div>
+        <div class="skill">SwiftUI (Basic)</div>
+        <div class="skill">Auto Layout</div>
+        <div class="skill">Storyboards</div>
+        <div class="skill">Core Data</div>
         <div class="skill">MVVM</div>
         <div class="skill">REST APIs</div>
+        <div class="skill">JSON</div>
         <div class="skill">URLSession</div>
         <div class="skill">Firebase</div>
         <div class="skill">Google Maps</div>
         <div class="skill">Razorpay</div>
-        <div class="skill">Git & GitHub</div>
+        <div class="skill">CocoaPods</div>
+        <div class="skill">Swift Package Manager</div>
+        <div class="skill">Git</div>
         <div class="skill">Xcode</div>
-        <div class="skill">Postman</div>
+        <div class="skill">App Store Connect</div>
       </div>
 
     </div>
@@ -644,55 +699,53 @@
           <h3>Karikadai</h3>
 
           <div class="project-type">
-            Meat E-commerce iOS Application
+            E-commerce iOS Application
           </div>
 
           <p>
-            An e-commerce application that allows customers
-            to browse fresh meat products, place orders and
-            make online payments.
+            A meat e-commerce application that enables customers
+            to discover products, manage shopping carts, place
+            orders and make online payments.
           </p>
 
           <div class="project-gallery">
 
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/85/25/2b852522-0b3f-2039-7dba-f8a9f34fbfea/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_13.48.14.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/85/25/2b852522-0b3f-2039-7dba-f8a9f34fbfea/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_13.48.14.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
               <img
                 src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/85/25/2b852522-0b3f-2039-7dba-f8a9f34fbfea/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_13.48.14.png/600x1300bb.webp"
-                alt="Karikadai iOS app screenshot"
+                alt="Karikadai iOS application screenshot"
                 loading="lazy">
             </a>
 
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/ee/b1/0feeb10c-0b24-1cab-af78-ab2ff1195f0f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_15.27.30.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/ee/b1/0feeb10c-0b24-1cab-af78-ab2ff1195f0f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_15.27.30.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
               <img
                 src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/ee/b1/0feeb10c-0b24-1cab-af78-ab2ff1195f0f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-02-28_at_15.27.30.png/600x1300bb.webp"
-                alt="Karikadai shopping app screen"
+                alt="Karikadai shopping application screen"
                 loading="lazy">
             </a>
 
           </div>
 
-          <h4>Key Responsibilities</h4>
+          <h4>Key Contributions</h4>
 
           <ul>
-            <li>Developed application UI using Swift and UIKit.</li>
-            <li>Integrated REST APIs and third-party SDKs.</li>
-            <li>Integrated Razorpay for online payments.</li>
-            <li>Used Google Maps for delivery address selection.</li>
-            <li>Implemented Firebase order notifications.</li>
-            <li>Worked on testing, debugging and App Store deployment.</li>
+            <li>Developed product discovery, product details and shopping cart workflows.</li>
+            <li>Worked on checkout, order management and user authentication.</li>
+            <li>Integrated Razorpay for online transactions.</li>
+            <li>Integrated Google Maps for location-based services.</li>
+            <li>Implemented an in-app Bargain Chat feature for price negotiation.</li>
+            <li>Configured Firebase Cloud Messaging for push notifications.</li>
+            <li>Integrated backend services through REST APIs.</li>
+            <li>Contributed to App Store publication; the app reached 100+ downloads.</li>
           </ul>
-
-          <div class="challenge">
-            <strong>PROBLEM SOLVING</strong>
-            <p>
-              Resolved a payment-status synchronization issue.
-              The team implemented a Razorpay webhook so the
-              backend could reliably receive payment updates,
-              even when the app did not complete its status API call.
-            </p>
-          </div>
 
           <div class="tags">
             <span>Swift</span>
@@ -700,7 +753,7 @@
             <span>MVVM</span>
             <span>REST API</span>
             <span>Razorpay</span>
-            <span>Firebase</span>
+            <span>Firebase FCM</span>
             <span>Google Maps</span>
           </div>
 
@@ -716,49 +769,79 @@
 
         </article>
 
-        <!-- PROJECT 02: ROTA -->
+        <!-- PROJECT 02: RODA -->
 
         <article class="project">
 
           <div class="project-number">PROJECT 02</div>
 
-          <h3>Rota</h3>
+          <h3>RODA</h3>
 
           <div class="project-type">
-            Vehicle Booking iOS Application
+            Vehicle Booking iOS Applications
           </div>
 
           <p>
-            A vehicle-booking application with location-based
-            functionality and online payment integration.
+            A vehicle-booking platform consisting of separate
+            User and Driver iOS applications, supporting
+            vehicle bookings, trip management and driver operations.
           </p>
 
-          <h4>Key Responsibilities</h4>
+          <div class="project-gallery">
+
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/81/0a/42810a37-173f-4800-c4fc-6487f3385f4a/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.35.17.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
+              <img
+                src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/81/0a/42810a37-173f-4800-c4fc-6487f3385f4a/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.35.17.png/600x1300bb.webp"
+                alt="RODA delivery application screenshot"
+                loading="lazy">
+            </a>
+
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/eb/aa28eb2d-e383-1f0f-5809-7c47a2643890/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.34.21.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
+              <img
+                src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/eb/aa28eb2d-e383-1f0f-5809-7c47a2643890/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.34.21.png/600x1300bb.webp"
+                alt="RODA application screen"
+                loading="lazy">
+            </a>
+
+          </div>
+
+          <h4>Key Contributions</h4>
 
           <ul>
-            <li>Developed iOS application screens using UIKit.</li>
-            <li>Followed MVVM architecture.</li>
-            <li>Integrated REST APIs.</li>
-            <li>Worked on Razorpay payment integration.</li>
-            <li>Debugged location and address-related issues.</li>
+            <li>Worked on two separate iOS applications: User and Driver.</li>
+            <li>Developed vehicle booking and trip management features.</li>
+            <li>Implemented real-time driver location tracking using Google Maps.</li>
+            <li>Integrated Firebase Phone Authentication for OTP verification.</li>
+            <li>Configured Firebase Cloud Messaging for booking updates.</li>
+            <li>Connected backend services through REST APIs.</li>
+            <li>Structured application components using MVVM architecture.</li>
           </ul>
-
-          <div class="challenge">
-            <strong>PROBLEM SOLVING</strong>
-            <p>
-              Fixed an issue where reverse geocoding ran twice
-              and produced an incorrect address. Used a Boolean
-              flag and coordinate validation to control the flow.
-            </p>
-          </div>
 
           <div class="tags">
             <span>Swift</span>
             <span>UIKit</span>
             <span>MVVM</span>
             <span>REST API</span>
-            <span>Razorpay</span>
             <span>Google Maps</span>
+            <span>Firebase</span>
+          </div>
+
+          <div class="project-actions">
+            <a
+              href="https://apps.apple.com/in/app/roda-delivery/id6751432518"
+              target="_blank"
+              rel="noopener"
+              class="btn">
+              View on App Store ↗
+            </a>
           </div>
 
         </article>
@@ -772,100 +855,64 @@
           <h3>Savefy</h3>
 
           <div class="project-type">
-            Shopping and Deals iOS Application
+            Offers and Deals iOS Application
           </div>
 
           <p>
-            A shopping and savings application that helps users
-            discover deals, discounts and offers across online
-            and local stores.
+            An offers and deals platform featuring business
+            profiles, shop listings, discounts and promotional
+            offers to help users discover local businesses.
           </p>
 
           <div class="project-gallery">
 
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f0/85/1cf0857c-f5d2-1ea7-9755-1ee9a8adcf8e/Frame_1321315733.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f0/85/1cf0857c-f5d2-1ea7-9755-1ee9a8adcf8e/Frame_1321315733.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
               <img
                 src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f0/85/1cf0857c-f5d2-1ea7-9755-1ee9a8adcf8e/Frame_1321315733.png/600x1300bb.webp"
-                alt="Savefy iOS app screenshot"
+                alt="Savefy iOS application screenshot"
                 loading="lazy">
             </a>
 
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/ae/b4/a3aeb499-34da-eac4-e44c-202d76560d41/Frame_1321315738.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
+            <a
+              href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/ae/b4/a3aeb499-34da-eac4-e44c-202d76560d41/Frame_1321315738.png/600x1300bb.webp"
+              target="_blank"
+              rel="noopener">
+
               <img
                 src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/ae/b4/a3aeb499-34da-eac4-e44c-202d76560d41/Frame_1321315738.png/600x1300bb.webp"
-                alt="Savefy shopping app screen"
+                alt="Savefy offers application screen"
                 loading="lazy">
             </a>
 
           </div>
 
+          <h4>Key Contributions</h4>
+
+          <ul>
+            <li>Created business profiles, shop listings and promotional offer features.</li>
+            <li>Integrated Google Maps for location-based business discovery.</li>
+            <li>Configured Firebase OTP Authentication for user verification.</li>
+            <li>Configured Firebase Cloud Messaging for promotional and application notifications.</li>
+            <li>Retrieved and displayed dynamic business information and offers through REST APIs.</li>
+            <li>Contributed to App Store publication; the app achieved 50+ downloads.</li>
+          </ul>
+
           <div class="tags">
-            <span>iOS Application</span>
-            <span>Shopping</span>
-            <span>Deals & Discounts</span>
+            <span>Swift</span>
+            <span>UIKit</span>
+            <span>MVVM</span>
+            <span>REST API</span>
+            <span>Google Maps</span>
+            <span>Firebase</span>
           </div>
 
           <div class="project-actions">
             <a
               href="https://apps.apple.com/in/app/savefy/id6749136684"
-              target="_blank"
-              rel="noopener"
-              class="btn">
-              View on App Store ↗
-            </a>
-          </div>
-
-        </article>
-
-        <!-- PROJECT 04: RODA DELIVERY -->
-
-        <article class="project">
-
-          <div class="project-number">PROJECT 04</div>
-
-          <h3>Roda Delivery</h3>
-
-          <div class="project-type">
-            On-demand Delivery iOS Application
-          </div>
-
-          <p>
-            A delivery application designed for booking and
-            tracking deliveries, including groceries, food,
-            parcels and other items.
-          </p>
-
-          <div class="project-gallery">
-
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/81/0a/42810a37-173f-4800-c4fc-6487f3385f4a/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.35.17.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
-              <img
-                src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/81/0a/42810a37-173f-4800-c4fc-6487f3385f4a/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.35.17.png/600x1300bb.webp"
-                alt="Roda Delivery app screenshot"
-                loading="lazy">
-            </a>
-
-            <a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/eb/aa28eb2d-e383-1f0f-5809-7c47a2643890/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.34.21.png/600x1300bb.webp"
-               target="_blank" rel="noopener">
-              <img
-                src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/eb/aa28eb2d-e383-1f0f-5809-7c47a2643890/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-08-23_at_18.34.21.png/600x1300bb.webp"
-                alt="Roda Delivery booking screen"
-                loading="lazy">
-            </a>
-
-          </div>
-
-          <div class="tags">
-            <span>iOS Application</span>
-            <span>Delivery</span>
-            <span>Order Tracking</span>
-          </div>
-
-          <div class="project-actions">
-            <a
-              href="https://apps.apple.com/in/app/roda-delivery/id6751432518"
               target="_blank"
               rel="noopener"
               class="btn">
@@ -891,26 +938,42 @@
         <div class="timeline">
 
           <div class="timeline-item">
-            <h3>iOS Application Development</h3>
 
-            <p>2.5 years of experience</p>
+            <h3>Smarther Technologies</h3>
 
             <p>
-              Swift, UIKit, MVVM, REST API integration,
-              Firebase, Google Maps and payment gateway
-              integrations.
+              <strong>iOS Application Developer</strong>
+              | May 2024 – Present
             </p>
+
+            <p>
+              Engineer and maintain iOS applications using
+              Swift and UIKit across multiple client projects.
+              Develop application components using MVVM,
+              integrate third-party SDKs, deliver e-commerce
+              and vehicle-booking workflows, prepare App Store
+              submissions and resolve technical issues.
+            </p>
+
           </div>
 
           <div class="timeline-item">
-            <h3>Android Application Development</h3>
 
-            <p>Previous experience · Approximately 1.5 years</p>
+            <h3>Smarther Technologies</h3>
 
             <p>
-              Java, Kotlin, Android Studio, XML, Firebase
-              and Retrofit.
+              <strong>Android Application Developer</strong>
+              | October 2022 – May 2024
             </p>
+
+            <p>
+              Built Android application screens and features
+              using Java and XML. Integrated backend services
+              through REST APIs using Retrofit and handled
+              API response data, debugging, application
+              maintenance and release activities.
+            </p>
+
           </div>
 
         </div>
@@ -919,54 +982,175 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
+  <!-- EDUCATION -->
 
-  <section id="contact">
-    <div class="container contact">
+  <section id="education">
+    <div class="container">
 
-      <div class="section-label">LET'S CONNECT</div>
+      <div class="section-label">ACADEMIC BACKGROUND</div>
+      <h2>Education</h2>
 
-      <h2>Have an opportunity?</h2>
+      <div class="panel education">
 
-      <p>
-        I'm interested in iOS Developer opportunities where
-        I can contribute my mobile development experience,
-        continue learning and grow as an engineer.
-      </p>
+        <h3>
+          Bachelor of Computer Applications (BCA)
+        </h3>
 
-      <div class="buttons" style="justify-content:center">
+        <p>
+          Hindustan College of Arts and Science
+        </p>
 
-        <a
-          href="mailto:santhoshs4127@gmail.com"
-          class="btn">
-          Email Me
-        </a>
-
-        <a
-          href="https://github.com/santhosh-mobiledev"
-          target="_blank"
-          rel="noopener"
-          class="btn secondary">
-          GitHub
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/santhosh69"
-          target="_blank"
-          rel="noopener"
-          class="btn secondary">
-          LinkedIn
-        </a>
+        <p>
+          2022 | CGPA: 75%
+        </p>
 
       </div>
 
     </div>
   </section>
 
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-label">LET'S CONNECT</div>
+      <h2>Get In Touch</h2>
+
+      <div class="contact-grid">
+
+        <div class="contact-info panel">
+
+          <h3>Contact Information</h3>
+
+          <p>
+            I'm open to iOS Developer opportunities and
+            professional collaborations. Feel free to
+            contact me.
+          </p>
+
+          <p>
+            <strong>Location:</strong><br>
+            Chennai, India
+          </p>
+
+          <p>
+            <strong>Mobile:</strong><br>
+            <a href="tel:+917810041499">
+              +91 7810041499
+            </a>
+          </p>
+
+          <p>
+            <strong>Email:</strong><br>
+            <a href="mailto:santhoshs4127@gmail.com">
+              santhoshs4127@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>LinkedIn:</strong><br>
+            <a
+              href="https://www.linkedin.com/in/santhoshs69"
+              target="_blank"
+              rel="noopener">
+              LinkedIn Profile ↗
+            </a>
+          </p>
+
+          <p>
+            <strong>GitHub:</strong><br>
+            <a
+              href="https://github.com/santhosh-mobiledev"
+              target="_blank"
+              rel="noopener">
+              GitHub Profile ↗
+            </a>
+          </p>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/santhoshs4127@gmail.com"
+          method="POST">
+
+          <h3 style="margin-bottom:20px;">
+            Send Me a Message
+          </h3>
+
+          <input
+            type="hidden"
+            name="_subject"
+            value="New Portfolio Contact Message">
+
+          <div class="form-group">
+
+            <label for="name">Your Name</label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required>
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="email">Your Email</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              required>
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="subject">Subject</label>
+
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="Enter subject"
+              required>
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="message">Message</label>
+
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Write your message here..."
+              required></textarea>
+
+          </div>
+
+          <button type="submit" class="btn">
+            Send Message ↗
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
-  © 2026 Santhosh · Designed and developed with HTML & CSS.
+  © 2026 Santhosh S · iOS Application Developer
 </footer>
 
 </body>
